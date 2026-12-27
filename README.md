@@ -21,7 +21,7 @@ You can also just ask: *"where did I leave off?"*, *"get yesterday's version of 
 Needs Python 3.10+. `blame` needs Windows 10/11 instead. In Claude Code:
 
 ```text
-/plugin marketplace add Mr-Aurevo-X/agent-aftercare
+/plugin marketplace add MrAurevo/agent-aftercare
 /plugin install aftercare@agent-aftercare
 ```
 
