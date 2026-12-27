@@ -58,3 +58,10 @@ GIT WORK NOT SAVED OR NOT SENT, RIGHT NOW (1)
   documents. For keys alone, [gitleaks](https://github.com/gitleaks/gitleaks) goes deeper.
 
 How it works: [docs/design.md](docs/design.md). Tests: `python -m unittest discover -s tests`. License: MIT.
+
+## Disclaimer
+
+> [!IMPORTANT]
+> **Provided as is, without warranty of any kind.** You use it at your own risk. To the extent permitted by law, the author is not liable for any damage or loss of data.
+>
+> **The only official source is [this repository](https://github.com/MrAurevo/agent-aftercare).** The author is not responsible for copies, modified versions or downloads offered anywhere else.
